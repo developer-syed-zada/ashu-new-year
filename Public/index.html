@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff8f0">
+<meta name="robots" content="noindex,nofollow">
+<title>A little surprise 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="mute" class="mute hidden">🎵 Music: On</button>
+
+<section id="lock" class="screen">
+  <img class="bunting" src="bunting.webp" alt="">
+  <img class="clock" src="clock.webp" alt="">
+  <div id="waitBox">
+    <h1>2027</h1>
+    <p>Sabar... surprise 12 bajay khulega 🤫</p>
+    <div class="grid four" id="count"></div>
+  </div>
+  <form id="form" class="card hidden" autocomplete="off">
+    <img class="guide" src="thinking.webp" alt="">
+    <p>password ke bina access ni ha 🤧</p>
+    <div class="pw"><input id="pw" type="password" placeholder="password yahan likho" autocapitalize="off" spellcheck="false"><button type="button" id="eye">👁</button></div>
+    <button class="btn">Kholen ab 😌</button>
+    <p id="msg"></p>
+  </form>
+</section>
+
+<section id="stage" class="screen hidden">
+  <div id="reveal">
+    <img class="guide" src="wave.webp" alt="">
+    <h1 id="rName"></h1>
+    <div id="nicks" class="card"></div>
+    <button class="btn" id="enter">ayen aagy brhte.. 😌 →</button>
+  </div>
+  <div id="curtains">
+    <div class="drape left"></div><div class="drape right"></div><div class="valance"></div>
+    <button class="btn gold" id="openCurtain">Parda kholo 🎭</button>
+  </div>
+</section>
+
+<main id="app" class="hidden">
+  <section id="home" class="view">
+    <img class="bunting" src="bunting.webp" alt="">
+    <h1>Happy New Year<br><span id="hName"></span></h1>
+    <img class="guide" src="wave.webp" alt="">
+    <div id="welcome" class="typed"></div>
+    <div class="card">
+      <img class="sticker small" src="clock.webp" alt="">
+      <h3>Hamari baat cheet ko ho gaye ⏳</h3>
+      <div class="grid three" id="since"></div>
+      <p class="note" id="clockNote"></p>
+      <button class="btn" id="go">Let's go ✨</button>
+    </div>
+    <div id="menu">
+      <button class="row" data-go="memories"><img src="envelope.webp" alt=""><span><b>Yaadein</b><small>3 memories 💌</small></span></button>
+      <button class="row flip" data-go="quiz"><img src="teddy.webp" alt=""><span><b>Let's Play</b><small>6 sawal, apke jawab 👀</small></span></button>
+      <button class="row" data-go="choco"><img src="bouquet.webp" alt=""><span><b>Chocolate Box</b><small>Har ek mein message 🍫</small></span></button>
+      <button class="row flip" id="final"><img src="gift.webp" alt=""><span><b>New Year Time</b><small id="lockTag">🔒 Locked</small></span></button>
+    </div>
+    <p class="note" id="checks"></p>
+    <button class="btn ghost" id="reset">Sb clear karke dobara shuru</button>
+  </section>
+
+  <section id="memories" class="view hidden">
+    <button class="btn ghost home">← Home</button>
+    <h2>Our Little Memories</h2>
+    <div id="memList"></div>
+  </section>
+
+  <section id="quiz" class="view hidden">
+    <button class="btn ghost home">← Home</button>
+    <h2>Sawal Jawab</h2>
+    <div class="card" id="qBox">
+      <div class="bar"><i id="prog"></i></div>
+      <h3 id="qText"></h3>
+      <textarea id="answer" maxlength="1000" placeholder="Jo dil mein aaye likho… 💭"></textarea>
+      <div class="btns"><button class="btn ghost" id="prev">← Back</button><button class="btn" id="next">Next →</button></div>
+      <p class="note" id="react"></p>
+    </div>
+    <div class="card hidden" id="review">
+      <h3>Apne jawab dekh lo 💌</h3><div id="reviewList"></div>
+      <div class="btns"><button class="btn ghost" id="edit">← Edit</button><button class="btn" id="finish">Finish 🏆</button></div>
+    </div>
+    <div class="card hidden" id="result">
+      <img class="guide" src="thumbsup.webp" alt="">
+      <h2>Certified Huhhh Partner 🏆</h2>
+      <button class="btn ghost" id="again">Jawab dekho / badlo</button>
+    </div>
+  </section>
+
+  <section id="choco" class="view hidden">
+    <button class="btn ghost home">← Home</button>
+    <h2>Chocolate Messages</h2>
+    <div id="chocoList" class="chocos"></div>
+    <div class="card"><h3>🎲 Random Message</h3><button class="btn" id="rand">Surprise me 😄</button><p id="randOut"></p></div>
+    <div class="card"><h3>Ps… ek choti si baat 👀</h3><button class="btn ghost" id="secretBtn">Isko mat dabana 🙄</button><p id="secret"></p></div>
+  </section>
+
+  <section id="newyear" class="view hidden">
+    <button class="btn ghost home">← Home</button>
+    <div id="s1">
+      <h2>Ek tohfa 🎁</h2>
+      <button class="tap" id="gift"><img class="sticker pulse" src="gift.webp" alt="Gift"></button>
+      <p class="arrow">⤴<br>Tap Here</p>
+    </div>
+    <div id="s2" class="hidden">
+      <img class="sticker glow" src="fireworks.webp" alt="">
+      <h1>Happy New Year<br><em>2027</em></h1>
+      <button class="tap" id="env"><img class="sticker pulse" src="envelope.webp" alt="Letter"></button>
+      <p class="arrow">⤴<br>Lifafa kholo</p>
+    </div>
+    <div id="s3" class="hidden">
+      <img class="guide" src="shy.webp" alt="">
+      <div class="card letter" id="letter"></div>
+      <img class="sticker" src="tulips.webp" alt="">
+      <div class="card hidden" id="replies">
+        <h3>Apke jawab 💬</h3>
+        <p class="note">Jab tak aap khud send ni karengi, mujhe pata ni chalega 🤧</p>
+        <div id="replyList"></div>
+        <div class="btns"><button class="btn" id="wa">WhatsApp 📲</button><button class="btn ghost" id="copy">Copy 📋</button><button class="btn ghost" id="pdf">PDF 💌</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="modal" class="modal hidden"><div class="box">
+  <button id="close" class="close">×</button>
+  <h3 id="mTitle"></h3><div id="mBody"></div>
+</div></div>
+<div id="buddy" class="hidden"><div id="bubble"></div><button id="face"><img id="faceImg" src="wave.webp" alt=""></button></div>
+<div id="toast" class="hidden"></div>
+<canvas id="fx"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
